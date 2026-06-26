@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=Just+Another+Hand&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Caladea", serif;
+  --font-display: "Just Another Hand", cursive;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-brand-pink-soft: #fcf6fc;
+  --color-brand-pink-light: #f5eef5;
+  --color-brand-pink: #b886b1;
+  --color-brand-pink-medium: #8a5082;
+  --color-brand-pink-dark: #5c2d55;
+}
+
+@utility bg-smooth-gradient {
+  background: radial-gradient(circle at top right, #fcf6fc 0%, #ffffff 100%);
+}
