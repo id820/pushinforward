@@ -5,6 +5,7 @@
 
 import Header from './components/Header';
 import Hero from './components/Hero';
+import DownloadSection from './components/DownloadSection';
 
 export default function App() {
   return (
@@ -16,6 +17,9 @@ export default function App() {
       <main className="relative h-full w-full">
         {/* Hero Section containing main title, slogan, mobile app store CTA buttons, and desktop-only QR Code */}
         <Hero />
+
+        {/* Centered Phone and App Download Badges Section */}
+        <DownloadSection />
       </main>
     </div>
   );
