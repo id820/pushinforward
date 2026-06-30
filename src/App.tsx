@@ -6,6 +6,8 @@
 import Header from './components/Header';
 import Hero from './components/Hero';
 import DownloadSection from './components/DownloadSection';
+import CallToAction from './components/CallToAction';
+import Footer from './components/Footer';
 
 export default function App() {
   return (
@@ -20,7 +22,13 @@ export default function App() {
 
         {/* Centered Phone and App Download Badges Section */}
         <DownloadSection />
+
+        {/* Final Bottom Call to Action Section */}
+        <CallToAction />
       </main>
+
+      {/* Minimalist Footer */}
+      <Footer />
     </div>
   );
 }

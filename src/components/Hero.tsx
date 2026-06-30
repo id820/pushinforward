@@ -24,7 +24,7 @@ export default function Hero() {
           src={ASSETS.background}
           alt="Ambition Crush Context Background"
           referrerPolicy="no-referrer"
-          className="absolute right-0 top-0 h-full w-full lg:w-2/3 object-cover object-[right_center] opacity-30 select-none pointer-events-none"
+          className="absolute right-0 top-0 h-full w-full object-cover object-[right_center] opacity-30 select-none pointer-events-none"
         />
         {/* Custom gradient masking for visual smoothness */}
         <div className="absolute inset-0 bg-gradient-to-r from-white via-white/80 to-transparent"></div>
@@ -68,23 +68,19 @@ export default function Hero() {
               className="flex flex-col sm:flex-row items-center gap-6 w-full lg:w-auto"
             >
               {/* Column for downloads */}
-              <div className="flex flex-col gap-3 w-full sm:w-56">
+              <div className="flex flex-col sm:flex-row lg:flex-col gap-4 w-full sm:w-auto items-center lg:items-start">
                 {/* Apple App Store */}
                 <a
                   href={ASSETS.appStore}
                   target="_blank"
                   rel="noreferrer"
-                  className="group relative w-full inline-flex items-center justify-center bg-gray-950 text-white font-medium rounded-2xl px-5 py-3 transition-all duration-300 hover:bg-gray-900 hover:shadow-xl hover:-translate-y-0.5"
+                  className="transition-transform duration-300 hover:scale-105 active:scale-95 flex justify-center lg:justify-start"
                 >
-                  <div className="flex items-center text-left">
-                    <svg className="w-5 h-5 mr-3 fill-current text-white" viewBox="0 0 24 24">
-                      <path d="M18.71,19.5C17.88,20.74 17,21.95 15.66,22C14.32,22.05 13.89,21.24 12.37,21.24C10.84,21.24 10.37,21.97 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.1,16.67C20.08,16.74 19.67,18.11 18.71,19.5M15.97,4.17C16.63,3.37 17.07,2.28 16.95,1C16,1.04 14.9,1.6 14.24,2.38C13.68,3.04 13.19,4.14 13.34,5.39C14.39,5.47 15.4,4.88 15.97,4.17Z" />
-                    </svg>
-                    <div>
-                      <span className="block text-[8px] font-bold tracking-widest text-gray-400 uppercase leading-none">Download on the</span>
-                      <span className="block text-sm font-extrabold mt-0.5">App Store</span>
-                    </div>
-                  </div>
+                  <img
+                    src="/apple.png"
+                    alt="Download on the App Store"
+                    className="w-56 sm:w-48 h-auto drop-shadow-md"
+                  />
                 </a>
 
                 {/* Google Play Store */}
@@ -92,17 +88,13 @@ export default function Hero() {
                   href={ASSETS.playStore}
                   target="_blank"
                   rel="noreferrer"
-                  className="group relative w-full inline-flex items-center justify-center bg-gray-900 text-white font-medium rounded-2xl px-5 py-3 transition-all duration-300 hover:bg-gray-800 hover:shadow-xl hover:-translate-y-0.5"
+                  className="transition-transform duration-300 hover:scale-105 active:scale-95 flex justify-center lg:justify-start"
                 >
-                  <div className="flex items-center text-left">
-                    <svg className="w-5 h-5 mr-3 fill-current text-white" viewBox="0 0 24 24">
-                      <path d="M3,5.27V18.73L16.55,12L3,5.27M17.87,11.33L19.42,12.1L17.87,12.87L3.87,19.83L16.55,12L3.87,4.17L17.87,11.33Z" />
-                    </svg>
-                    <div>
-                      <span className="block text-[8px] font-bold tracking-widest text-gray-400 uppercase leading-none">Get it on</span>
-                      <span className="block text-sm font-extrabold mt-0.5">Google Play</span>
-                    </div>
-                  </div>
+                  <img
+                    src="/android.png"
+                    alt="Get it on Google Play"
+                    className="w-56 sm:w-48 h-auto drop-shadow-md"
+                  />
                 </a>
               </div>
 
