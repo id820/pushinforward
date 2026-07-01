@@ -1,6 +1,8 @@
 {
-  "name": "Ambition Crush",
-  "description": "Play trivia to directly support Ambition Crush. Download the App for iOS and Android.",
+  "name": "Pushin' Forward",
+  "description": "Play trivia to directly support Pushin' Forward. Download the App for iOS and Android.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }

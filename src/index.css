@@ -1,20 +1,20 @@
-@import url('https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=Just+Another+Hand&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Bebas+Neue&family=JetBrains+Mono:wght@400;500&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Caladea", serif;
-  --font-display: "Just Another Hand", cursive;
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Bebas Neue", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
   
-  --color-brand-pink-soft: #fcf6fc;
-  --color-brand-pink-light: #f5eef5;
-  --color-brand-pink: #b886b1;
-  --color-brand-pink-medium: #8a5082;
-  --color-brand-pink-dark: #5c2d55;
+  --color-brand-pink-soft: #111111;
+  --color-brand-pink-light: #222222;
+  --color-brand-pink: #1eb036;
+  --color-brand-pink-medium: #26b63d;
+  --color-brand-pink-dark: #19802a;
 }
 
 @utility bg-smooth-gradient {
-  background: radial-gradient(circle at top right, #fcf6fc 0%, #ffffff 100%);
+  background: radial-gradient(circle at top right, #1a1a1a 0%, #000000 100%);
 }
 
 /* Custom Scrollbar Styling */
@@ -42,4 +42,6 @@
 html {
   scrollbar-width: auto;
   scrollbar-color: var(--color-brand-pink-medium) var(--color-brand-pink-soft);
+  background-color: #000000;
+  color: #ffffff;
 }

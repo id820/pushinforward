@@ -1,8 +1,8 @@
 import { FeatureCard } from './types';
 
 export const ASSETS = {
-  background: "/bg-img-top.jpg",
-  logo: "https://id820.net/misc/clientes/ambitioncrush/assets/logo-black.png",
+  background: "./public/bg-img-top.jpg",
+  logo: "./public/logo.png",
   appStore: "https://apps.apple.com", // Mock apple app store link
   playStore: "https://play.google.com/store", // Mock google play store link
 };

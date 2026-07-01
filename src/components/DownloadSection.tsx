@@ -22,26 +22,25 @@ const SquiggleOutline = ({ className }: { className?: string }) => (
 
 export default function DownloadSection() {
   return (
-    <section 
-      id="download-section" 
-      className="relative min-h-[100vh] py-24 md:py-32 overflow-hidden border-t border-brand-pink-light bg-cover bg-center flex items-center justify-center"
-      style={{ backgroundImage: "url('/download-background.jpg')" }}
+    <section
+      id="download-section"
+      className="relative min-h-[100vh] py-24 md:py-32 overflow-hidden border-t border-brand-pink-light flex items-center justify-center bg-[#0F1610]"
     >
       {/* Animated Gradient Orbs */}
-      <motion.div 
-        animate={{ 
+      <motion.div
+        animate={{
           scale: [1, 1.2, 1],
-          opacity: [0.4, 0.6, 0.4],
+          opacity: [0.7, 0.9, 0.7],
           x: [0, 50, 0],
           y: [0, -30, 0]
         }}
         transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
         className="absolute top-1/4 left-1/4 w-[300px] h-[300px] md:w-[500px] md:h-[500px] bg-brand-pink/30 rounded-full blur-3xl z-0 pointer-events-none"
       />
-      <motion.div 
-        animate={{ 
+      <motion.div
+        animate={{
           scale: [1, 1.3, 1],
-          opacity: [0.3, 0.5, 0.3],
+          opacity: [0.6, 0.8, 0.6],
           x: [0, -60, 0],
           y: [0, 40, 0]
         }}
@@ -50,7 +49,7 @@ export default function DownloadSection() {
       />
 
       {/* Grid Pattern Overlay */}
-      <div 
+      <div
         className="absolute inset-0 z-0 opacity-15 pointer-events-none"
         style={{
           backgroundImage: 'radial-gradient(rgba(138, 80, 130, 0.3) 1.5px, transparent 1.5px)',
@@ -59,7 +58,7 @@ export default function DownloadSection() {
       />
 
       {/* Skewed Mesh Grid pattern on the right */}
-      <div 
+      <div
         className="absolute right-0 top-0 w-1/3 h-full opacity-10 pointer-events-none z-0 hidden md:block"
         style={{
           backgroundImage: 'linear-gradient(rgba(138, 80, 130, 0.2) 1px, transparent 1px), linear-gradient(90deg, rgba(138, 80, 130, 0.2) 1px, transparent 1px)',
@@ -78,7 +77,7 @@ export default function DownloadSection() {
         >
           <StarOutline className="w-full h-full" />
         </motion.div>
-        
+
         {/* Top-Left Star 2 (Smaller) */}
         <motion.div
           animate={{ y: [0, -6, 0], rotate: [0, -20, 0], scale: [1, 1.1, 1] }}
@@ -171,32 +170,32 @@ export default function DownloadSection() {
           >
             {/* 3D Iridescent Android Mascot behind the button */}
             <motion.div
-              animate={{ 
+              animate={{
                 y: [0, -10, 0],
-                rotate: [-8, -6, -8] 
+                rotate: [-8, -6, -8]
               }}
-              transition={{ 
-                duration: 5.5, 
-                repeat: Infinity, 
-                ease: "easeInOut" 
+              transition={{
+                duration: 5.5,
+                repeat: Infinity,
+                ease: "easeInOut"
               }}
               className="absolute -z-10 w-[380px] lg:w-[450px] h-auto pointer-events-none select-none"
             >
-              <img 
-                src="/android-3d.png" 
+              <img
+                src="./public/android-3d.png"
                 alt="3D Android Mascot"
                 className="w-full h-auto object-contain filter drop-shadow-[0_20px_20px_rgba(138,80,130,0.12)] mix-blend-screen"
               />
             </motion.div>
 
             {/* Tilted Handwritten Text */}
-            <motion.div 
+            <motion.div
               animate={{ y: [0, -4, 0], rotate: [-10, -8, -10] }}
               transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
               className="absolute top-[20%] left-[-10px] lg:left-[-30px] flex flex-col items-center pointer-events-none select-none z-10"
             >
-              <span 
-                className="font-display font-black text-4xl lg:text-5xl text-brand-pink-dark tracking-wide drop-shadow-sm"
+              <span
+                className="font-display font-black text-4xl lg:text-5xl text-white tracking-wide drop-shadow-[0_4px_6px_rgba(0,0,0,0.9)]"
               >
                 get it for android
               </span>
@@ -213,7 +212,7 @@ export default function DownloadSection() {
               className="group block transition-transform duration-300 hover:scale-105 hover:rotate-[-2deg] z-10"
             >
               <img
-                src="/android.png"
+                src="./public/android.png"
                 alt="Get it on Google Play"
                 className="w-56 lg:w-64 h-auto drop-shadow-xl transition-all duration-300 group-hover:drop-shadow-2xl"
               />
@@ -229,8 +228,8 @@ export default function DownloadSection() {
             className="relative flex justify-center z-10 w-full"
           >
             <motion.img
-              src="/phone.png"
-              alt="Ambition Crush Cellphone Mockup"
+              src="./public/phone.png"
+              alt="Pushin' Forward Cellphone Mockup"
               className="w-72 lg:w-85 h-auto object-contain drop-shadow-[0_35px_40px_rgba(138,80,130,0.22)]"
               animate={{ y: [0, -20, 0] }}
               transition={{
@@ -251,33 +250,33 @@ export default function DownloadSection() {
           >
             {/* 3D Iridescent Apple Logo behind the button */}
             <motion.div
-              animate={{ 
+              animate={{
                 y: [0, -10, 0],
-                rotate: [8, 6, 8] 
+                rotate: [8, 6, 8]
               }}
-              transition={{ 
-                duration: 5.7, 
-                repeat: Infinity, 
+              transition={{
+                duration: 5.7,
+                repeat: Infinity,
                 ease: "easeInOut",
                 delay: 0.3
               }}
               className="absolute -z-10 w-[320px] lg:w-[380px] h-auto pointer-events-none select-none"
             >
-              <img 
-                src="/apple-3d.png" 
+              <img
+                src="./public/apple-3d.png"
                 alt="3D Apple Logo"
                 className="w-full h-auto object-contain filter drop-shadow-[0_20px_20px_rgba(138,80,130,0.12)] mix-blend-screen"
               />
             </motion.div>
 
             {/* Tilted Handwritten Text */}
-            <motion.div 
+            <motion.div
               animate={{ y: [0, -4, 0], rotate: [10, 8, 10] }}
               transition={{ duration: 3.2, repeat: Infinity, ease: "easeInOut", delay: 0.3 }}
               className="absolute top-[20%] right-[-10px] lg:right-[-30px] flex flex-col items-center pointer-events-none select-none z-10"
             >
-              <span 
-                className="font-display font-black text-4xl lg:text-5xl text-brand-pink-dark tracking-wide drop-shadow-sm"
+              <span
+                className="font-display font-black text-4xl lg:text-5xl text-white tracking-wide drop-shadow-[0_4px_6px_rgba(0,0,0,0.9)]"
               >
                 get it for iphone
               </span>
@@ -294,7 +293,7 @@ export default function DownloadSection() {
               className="group block transition-transform duration-300 hover:scale-105 hover:rotate-[2deg] z-10"
             >
               <img
-                src="/apple.png"
+                src="./public/apple.png"
                 alt="Download on the App Store"
                 className="w-56 lg:w-64 h-auto drop-shadow-xl transition-all duration-300 group-hover:drop-shadow-2xl"
               />
@@ -313,8 +312,8 @@ export default function DownloadSection() {
             className="relative justify-center w-full hidden"
           >
             <motion.img
-              src="/phone.png"
-              alt="Ambition Crush Cellphone Mockup"
+              src="./public/phone.png"
+              alt="Pushin' Forward Cellphone Mockup"
               className="w-56 sm:w-64 h-auto object-contain drop-shadow-[0_20px_25px_rgba(138,80,130,0.18)]"
               animate={{ y: [0, -12, 0] }}
               transition={{
@@ -327,13 +326,13 @@ export default function DownloadSection() {
 
           {/* Store Buttons stacked vertically on mobile */}
           <div className="flex flex-col justify-center items-center gap-14 w-full max-w-xs relative z-20 mt-4">
-            
+
             {/* Android Block */}
             <div className="flex flex-col items-center justify-center relative w-full gap-2">
               <motion.div
                 animate={{ rotate: [-4, -2, -4] }}
                 transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-                className="font-display font-black text-4xl text-brand-pink-dark drop-shadow-sm select-none"
+                className="font-display font-black text-4xl text-white drop-shadow-[0_4px_6px_rgba(0,0,0,0.9)] select-none"
               >
                 get it for android
               </motion.div>
@@ -344,7 +343,7 @@ export default function DownloadSection() {
                 transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
                 className="absolute -z-10 w-64 h-auto opacity-50 pointer-events-none select-none transform translateY(-5%)"
               >
-                <img src="/android-3d.png" alt="" className="w-full h-auto object-contain mix-blend-screen" />
+                <img src="./public/android-3d.png" alt="" className="w-full h-auto object-contain mix-blend-screen" />
               </motion.div>
               <a
                 href={ASSETS.playStore}
@@ -353,7 +352,7 @@ export default function DownloadSection() {
                 className="w-full max-w-[260px] transition-transform duration-300 hover:scale-105 active:scale-95 z-10 flex justify-center mx-auto"
               >
                 <img
-                  src="/android.png"
+                  src="./public/android.png"
                   alt="Get it on Google Play"
                   className="w-full h-auto drop-shadow-xl"
                 />
@@ -365,7 +364,7 @@ export default function DownloadSection() {
               <motion.div
                 animate={{ rotate: [4, 2, 4] }}
                 transition={{ duration: 3.2, repeat: Infinity, ease: "easeInOut" }}
-                className="font-display font-black text-4xl text-brand-pink-dark drop-shadow-sm select-none"
+                className="font-display font-black text-4xl text-white drop-shadow-[0_4px_6px_rgba(0,0,0,0.9)] select-none"
               >
                 get it for iphone
               </motion.div>
@@ -376,7 +375,7 @@ export default function DownloadSection() {
                 transition={{ duration: 4.7, repeat: Infinity, ease: "easeInOut", delay: 0.25 }}
                 className="absolute -z-10 w-56 h-auto opacity-50 pointer-events-none select-none transform translateY(-5%)"
               >
-                <img src="/apple-3d.png" alt="" className="w-full h-auto object-contain mix-blend-screen" />
+                <img src="./public/apple-3d.png" alt="" className="w-full h-auto object-contain mix-blend-screen" />
               </motion.div>
               <a
                 href={ASSETS.appStore}
@@ -385,7 +384,7 @@ export default function DownloadSection() {
                 className="w-full max-w-[260px] transition-transform duration-300 hover:scale-105 active:scale-95 z-10 flex justify-center mx-auto"
               >
                 <img
-                  src="/apple.png"
+                  src="./public/apple.png"
                   alt="Download on the App Store"
                   className="w-full h-auto drop-shadow-xl"
                 />
