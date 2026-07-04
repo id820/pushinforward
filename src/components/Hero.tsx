@@ -44,8 +44,8 @@ export default function Hero() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="font-display font-black text-6xl sm:text-8xl lg:text-[7.5rem] xl:text-[8.5rem] leading-[0.8] text-white uppercase mb-4 text-left"
             >
-              CRUSH YOUR <br />
-              <span className="text-brand-pink-medium">AMBITION.</span>
+              KEEP PUSHIN' <br />
+              <span className="text-brand-pink-medium">FORWARD.</span>
             </motion.h1>
 
             {/* Subheading */}

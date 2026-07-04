@@ -44,7 +44,7 @@ export default function DownloadApp() {
                     referrerPolicy="no-referrer"
                   />
                   <span className="font-display font-black text-xs text-gray-900 tracking-tight">
-                    Ambition <span className="text-brand-pink-medium">Crush</span>
+                    Pushin' <span className="text-brand-pink-medium">Forward</span>
                   </span>
                 </div>
 

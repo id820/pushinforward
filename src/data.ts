@@ -8,7 +8,7 @@ export const ASSETS = {
 };
 
 export const SLOGANS = [
-  "Test Your Core. Fuel Your Passion. Crush Your Goals.",
+  "Test Your Core. Fuel Your Passion. Push Your Limits.",
   "Supercharge your mind and directly support creative ambition with trivia.",
   "Where knowledge meets drive—play trivia to make a real-world impact!"
 ];
